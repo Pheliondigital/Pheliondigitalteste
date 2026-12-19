@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Phelion Digital – Sites e presença online para lojas locais</title>
+<meta name="description" content="Phelion Digital cria sites rápidos, otimiza o Google Meu Negócio e estrutura o Instagram para lojas físicas receberem clientes no WhatsApp.">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#02040A">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Phelion Digital">
+<meta property="og:title" content="Phelion Digital – Sites e presença online para lojas locais">
+<meta property="og:description" content="Sites rápidos no celular, SEO local no Google e conversão direta no WhatsApp para lojas físicas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "name": "Phelion Digital",
+      "description": "Criação de sites rápidos, posicionamento no Google e presença digital para lojas físicas locais.",
+      "areaServed": "BR",
+      "telephone": "+55-11-99430-2511",
+      "sameAs": ["https://www.instagram.com/pheliondigital/"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quanto tempo leva para o site da minha loja ir ao ar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Em projetos enxutos de página única ou vitrine local, a primeira proposta visual costuma sair em poucos dias úteis após a conversa inicial e o envio das fotos e informações da loja."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Preciso já ter domínio próprio ou perfil no Google Meu Negócio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Se você já tiver, conectamos tudo; se ainda não tiver, orientamos o registro do domínio e estruturamos o perfil da loja no Google para aparecer nas buscas da região."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O site funciona bem no celular e com WhatsApp?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. O layout é pensado primeiro para celular, com carregamento rápido e botões de WhatsApp com mensagem pronta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Posso pedir alterações de preços, horários ou fotos depois?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. Após a publicação, acompanhamos os primeiros ajustes e podemos combinar atualizações pontuais ou suporte contínuo."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --bg:#02040A;
+  --surface:#070B14;
+  --card:#0B111E;
+  --ink:#F2F4FB;
+  --muted:#9FB1CE;
+  --line:#16284F;
+  --blue:#2F8BFF;
+  --cyan:#19D3FF;
+  --ok:#2BD96B;
+  color-scheme:dark;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:calc(88px + env(safe-area-inset-top,0px));scroll-behavior:smooth;background:var(--bg)}
+body{
+  margin:0;
+  color:var(--ink);
+  font:400 17px/1.6 Figtree,system-ui,sans-serif;
+  background:
+    radial-gradient(900px 520px at 85% 8%,rgba(47,139,255,.18),transparent 62%),
+    radial-gradient(700px 460px at 10% 42%,rgba(25,211,255,.09),transparent 60%),
+    radial-gradient(800px 500px at 90% 78%,rgba(47,139,255,.12),transparent 62%),
+    linear-gradient(rgba(47,139,255,.05) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(47,139,255,.05) 1px,transparent 1px),
+    var(--bg);
+  background-size:auto,auto,auto,56px 56px,56px 56px,auto;
+  overflow-x:hidden;
+}
+
+.scroll-bar{
+  position:fixed;top:0;left:0;height:3px;width:0;z-index:1200;
+  background:linear-gradient(90deg,var(--blue),var(--cyan),var(--ok));
+  box-shadow:0 0 12px rgba(25,211,255,.65);
+  pointer-events:none;
+}
+
+h1,h2,h3{font-family:"Bricolage Grotesque",Figtree,system-ui,sans-serif;line-height:1.08;margin:0;letter-spacing:-.02em}
+h1{font-size:clamp(2.3rem,6vw,4rem);font-weight:800}
+h2{font-size:clamp(1.8rem,4vw,2.7rem);font-weight:700;background:linear-gradient(180deg,#fff 35%,#9CC4FF);-webkit-background-clip:text;background-clip:text;color:transparent}
+h3{font-size:1.25rem;font-weight:700;color:#fff}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+
+header{
+  position:sticky;top:12px;z-index:1000;
+  background:rgba(4,7,14,.84);
+  backdrop-filter:blur(14px);
+  border:1px solid var(--line);
+  border-radius:18px;
+  margin-top:14px;
+  padding:12px 20px;
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  box-shadow:0 12px 32px rgba(0,0,0,.45);
+}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+nav.desktop-nav{display:flex;gap:20px;align-items:center}
+nav.desktop-nav a.l{text-decoration:none;color:#B4BFD1;font-weight:500;font-size:.96rem;transition:color .15s ease}
+nav.desktop-nav a.l:hover{color:var(--cyan)}
+.logo{height:48px;width:auto;display:block}
+
+.menu-btn{
+  display:none;background:rgba(47,139,255,.12);border:1px solid var(--line);
+  color:#fff;border-radius:12px;padding:10px 14px;font:600 .95rem Figtree,sans-serif;cursor:pointer;
+}
+.mobile-drawer{
+  display:none;position:fixed;inset:0;z-index:1100;background:rgba(2,4,10,.95);
+  backdrop-filter:blur(12px);padding:28px 22px;flex-direction:column;gap:18px;
+}
+.mobile-drawer.open{display:flex}
+.mobile-drawer a{text-decoration:none;font-size:1.25rem;font-weight:600;color:#DCE6FF;padding:8px 0;border-bottom:1px solid rgba(47,139,255,.16)}
+.mobile-close{align-self:flex-end;background:transparent;border:1px solid var(--line);color:#fff;border-radius:999px;padding:8px 16px;cursor:pointer}
+
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  background:linear-gradient(135deg,#2F8BFF,#19B5FF);
+  color:#fff;font-weight:700;font-size:1rem;line-height:1.2;text-decoration:none;
+  padding:15px 28px;border-radius:999px;border:0;cursor:pointer;
+  box-shadow:0 8px 24px rgba(47,139,255,.35),inset 0 1px 0 rgba(255,255,255,.35);
+  transition:transform .15s ease,box-shadow .15s ease;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(47,139,255,.55),inset 0 1px 0 rgba(255,255,255,.4)}
+.btn:active{transform:translateY(0)}
+.btn:focus-visible,a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+.btn.alt{background:rgba(47,139,255,.08);box-shadow:none;border:2px solid var(--blue);color:#fff}
+.btn.alt:hover{background:rgba(47,139,255,.18);box-shadow:0 0 20px rgba(47,139,255,.3)}
+nav .btn{padding:11px 20px;font-size:.95rem}
+a.btn[href*="wa.me"]{background:linear-gradient(135deg,#2BD96B,#0FA958);box-shadow:0 8px 24px rgba(37,211,102,.35),inset 0 1px 0 rgba(255,255,255,.4)}
+a.btn[href*="wa.me"]:hover{box-shadow:0 12px 30px rgba(37,211,102,.5),inset 0 1px 0 rgba(255,255,255,.4)}
+a.btn[href*="wa.me"]::before{content:"";width:20px;height:20px;flex:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.78a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45c6.56 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.48-8.41'/%3E%3C/svg%3E") center/contain no-repeat}
+
+section{padding:72px 0}
+.sec-head{max-width:40em;margin-bottom:36px}
+.sec-head p{color:var(--muted);margin-top:12px}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:.82rem;font-weight:700;
+  letter-spacing:.08em;text-transform:uppercase;color:var(--cyan);
+  background:rgba(47,139,255,.12);border:1px solid rgba(47,139,255,.35);
+  padding:6px 12px;border-radius:999px;margin-bottom:14px;
+}
+
+.hx{
+  position:relative;overflow:hidden;isolation:isolate;
+  border-radius:30px;margin:18px 0 24px;padding:60px 52px;
+  display:grid;grid-template-columns:1.04fr .96fr;gap:24px;align-items:center;
+  color:#fff;
+  background:radial-gradient(760px 480px at 88% 42%,rgba(47,139,255,.32),transparent 62%),radial-gradient(520px 360px at 0% 100%,rgba(25,211,255,.14),transparent 62%),#03060E;
+  border:1px solid var(--line);
+}
+.hx::before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(47,139,255,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(47,139,255,.12) 1px,transparent 1px);background-size:44px 44px;-webkit-mask-image:radial-gradient(ellipse at 72% 62%,#000 0%,transparent 72%);mask-image:radial-gradient(ellipse at 72% 62%,#000 0%,transparent 72%)}
+.hx::after{content:"";position:absolute;top:0;left:10%;right:10%;height:1px;background:linear-gradient(90deg,transparent,var(--cyan),transparent)}
+.hx h1{font-size:clamp(2.3rem,5vw,3.9rem);font-weight:800;letter-spacing:-.035em;background:linear-gradient(180deg,#fff 30%,#9CC4FF);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hx p.lead{color:#B4BFD1;font-size:1.15rem;margin:20px 0 28px;max-width:32em}
+.hx svg{width:100%;height:auto;display:block}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.trust-strip{
+  margin-top:24px;display:flex;flex-wrap:wrap;gap:16px;color:#C4D3EA;font-size:.9rem;
+}
+.trust-strip span{display:inline-flex;align-items:center;gap:7px}
+.trust-strip i{width:8px;height:8px;border-radius:999px;background:var(--ok);box-shadow:0 0 8px var(--ok);display:inline-block}
+.hx .float{animation:hxf 7s ease-in-out infinite}
+.hx .pulse{animation:hxp 4s ease-in-out infinite}
+@keyframes hxf{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes hxp{0%,100%{opacity:.3}50%{opacity:.85}}
+
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:0 0 24px}
+.trust-card{
+  background:rgba(8,14,27,.86);border:1px solid var(--line);border-radius:18px;padding:18px 20px;
+}
+.trust-card strong{display:block;font-family:"Bricolage Grotesque",sans-serif;color:#fff;font-size:1.05rem;margin-bottom:4px}
+.trust-card span{color:var(--muted);font-size:.9rem}
+
+.bn{padding:0 0 28px}
+.banner{position:relative;overflow:hidden;border-radius:28px;border:1px solid var(--line);background:linear-gradient(120deg,#02040A 0%,#08142E 55%,#0F3A7A 100%);color:#fff;display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center;padding:52px 48px}
+.banner h2{font-size:clamp(1.7rem,3.6vw,2.5rem)}
+.banner p{color:#B4BFD1;margin:14px 0 24px;max-width:30em}
+.banner .bt{position:relative;z-index:1}
+.banner svg.art{width:100%;height:auto;display:block;position:relative;z-index:1}
+.banner .px{position:absolute;left:0;top:0;width:220px;height:auto;opacity:.9}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px;padding:0;list-style:none}
+.chips li{border:1px solid #2A3E6B;border-radius:999px;padding:6px 14px;font-size:.88rem;color:#DCE6FF;background:rgba(47,139,255,.1)}
+
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{
+  background:linear-gradient(180deg,rgba(14,24,44,.9),rgba(7,11,20,.95));
+  border:1px solid var(--line);border-radius:22px;overflow:hidden;
+  transition:border-color .18s ease,transform .18s ease,box-shadow .18s ease;
+}
+.card:hover{border-color:var(--blue);transform:translateY(-3px);box-shadow:0 16px 36px rgba(47,139,255,.16)}
+.card .ill{background:radial-gradient(260px 140px at 50% 45%,rgba(47,139,255,.22),rgba(8,14,28,.95));padding:18px 18px 0;border-bottom:1px solid rgba(47,139,255,.18)}
+.card .ill svg{width:100%;height:auto;display:block}
+.card .tx{padding:22px}
+.card .tx p{color:var(--muted);margin-top:8px;font-size:.98rem}
+
+.band{
+  background:rgba(6,10,20,.72);
+  border-top:1px solid rgba(47,139,255,.14);
+  border-bottom:1px solid rgba(47,139,255,.14);
+}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;border-top:2px solid var(--blue);padding:16px 14px 14px;background:linear-gradient(180deg,rgba(47,139,255,.06),transparent);border-radius:0 0 14px 14px}
+.steps li::before{content:counter(s);font:800 2rem "Bricolage Grotesque",sans-serif;color:var(--cyan);display:block}
+.steps h3{font-size:1.1rem;margin:4px 0 6px}
+.steps p{color:var(--muted);font-size:.95rem}
+
+.plan-card{
+  background:radial-gradient(360px 180px at 85% 0%,rgba(47,139,255,.16),transparent 65%),#080E1B;
+  border:1px solid var(--line);border-radius:24px;padding:28px;display:flex;flex-direction:column;justify-content:space-between;gap:22px;
+}
+.plan-card.featured{border-color:var(--cyan);box-shadow:0 16px 42px rgba(47,139,255,.2)}
+.plan-card ul{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:9px;color:#DCE6FF;font-size:.95rem}
+.plan-card li::before{content:"✓ ";color:var(--cyan);font-weight:700}
+
+.depo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.depo{
+  background:radial-gradient(420px 220px at 90% 0%,rgba(47,139,255,.18),transparent 65%),#080E1B;
+  border:1px solid var(--line);border-radius:22px;padding:26px;
+  display:flex;flex-direction:column;justify-content:space-between;gap:20px;
+  transition:border-color .18s ease,box-shadow .18s ease;
+}
+.depo:hover{border-color:var(--blue);box-shadow:0 12px 30px rgba(47,139,255,.16)}
+.depo-stars{color:var(--cyan);letter-spacing:2px;font-size:.95rem;margin-bottom:10px}
+.depo blockquote{margin:0;color:#DCE6FF;font-size:1rem;line-height:1.6}
+.depo-meta{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid rgba(47,139,255,.22);padding-top:14px}
+.depo-meta strong{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:1rem;color:#fff}
+.depo-meta span{display:block;font-size:.86rem;color:var(--muted)}
+.depo-tag{font-size:.78rem;font-weight:600;color:#9CC4FF;background:rgba(47,139,255,.14);border:1px solid rgba(47,139,255,.35);padding:5px 10px;border-radius:999px;white-space:nowrap}
+
+.faq-list{display:grid;gap:12px;max-width:860px}
+.faq-item{background:#080E1B;border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:border-color .15s ease,box-shadow .15s ease}
+.faq-item[open]{border-color:var(--blue);box-shadow:0 10px 28px rgba(47,139,255,.16)}
+.faq-item summary{list-style:none;cursor:pointer;padding:20px 24px;font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:1.08rem;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";flex:none;width:28px;height:28px;border-radius:999px;display:grid;place-items:center;background:rgba(47,139,255,.16);border:1px solid rgba(47,139,255,.45);color:var(--cyan);font-family:Figtree,sans-serif;font-size:1.2rem;line-height:1}
+.faq-item[open] summary::after{content:"–";background:var(--blue);color:#02040A;border-color:var(--blue)}
+.faq-body{padding:0 24px 20px;color:#B4BFD1;font-size:.98rem;line-height:1.65}
+
+.contact{text-align:center}
+.contact .box{
+  position:relative;overflow:hidden;
+  background:radial-gradient(600px 280px at 50% 0%,rgba(25,211,255,.28),transparent 70%),linear-gradient(135deg,#0B1D3E,#060E20 65%,#03060E);
+  border:1px solid var(--blue);box-shadow:0 20px 60px rgba(47,139,255,.2);
+  color:#fff;border-radius:28px;padding:56px 24px;
+}
+.contact .box::after{content:"";position:absolute;top:0;left:15%;right:15%;height:1px;background:linear-gradient(90deg,transparent,var(--cyan),transparent)}
+.contact .box p{margin:14px auto 26px;max-width:34em;color:#C4D3EA}
+.contact-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.copy-feedback{margin-top:12px;font-size:.9rem;color:var(--cyan);min-height:1.3em}
+
+footer{background:#03060E;border:1px solid var(--line);border-radius:18px;padding:18px 24px;margin-bottom:96px;align-items:center;color:#9FB1CE;font-size:.9rem;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer nav{display:flex;gap:18px;flex-wrap:wrap}
+footer nav a{text-decoration:none;color:#B4BFD1}
+footer nav a:hover{color:var(--cyan)}
+
+.wa-float{
+  position:fixed;right:22px;bottom:calc(22px + env(safe-area-inset-bottom,0px));z-index:999;
+  width:58px;height:58px;border-radius:999px;display:grid;place-items:center;
+  background:radial-gradient(circle at 30% 25%,rgba(25,211,255,.28),rgba(5,9,18,.96) 68%);
+  border:1.5px solid var(--blue);
+  box-shadow:0 10px 28px rgba(0,0,0,.65),0 0 18px rgba(47,139,255,.35),inset 0 1px 0 rgba(255,255,255,.2);
+  transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;
+}
+.wa-float::before{
+  content:"";position:absolute;inset:-6px;border-radius:999px;
+  border:1px solid rgba(25,211,255,.35);animation:wa-pulse 2.8s ease-out infinite;pointer-events:none;
+}
+.wa-float svg{width:28px;height:28px;fill:var(--ok);filter:drop-shadow(0 0 8px rgba(43,217,107,.55))}
+.wa-float:hover{transform:translateY(-3px) scale(1.05);border-color:var(--cyan);box-shadow:0 14px 32px rgba(0,0,0,.7),0 0 26px rgba(25,211,255,.55),0 0 12px rgba(43,217,107,.28)}
+@keyframes wa-pulse{0%{transform:scale(.95);opacity:.75}70%{transform:scale(1.22);opacity:0}100%{transform:scale(1.22);opacity:0}}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  .hx .float,.hx .pulse,.wa-float::before{animation:none;opacity:0}
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+@media (max-width:920px){
+  .trust-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:820px){
+  .hx,.banner,.grid3,.depo-grid{grid-template-columns:1fr}
+  .hx{padding:38px 22px}
+  .banner{padding:34px 24px}
+  .banner .px{width:140px}
+  .steps{grid-template-columns:1fr 1fr}
+  nav.desktop-nav{display:none}
+  .menu-btn{display:inline-flex;align-items:center;gap:6px}
+  section{padding:52px 0}
+}
+@media (max-width:520px){
+  .trust-grid,.steps{grid-template-columns:1fr}
+  .cta .btn,.banner .bt .btn,.contact .btn{width:100%}
+  .wa-float{right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:54px;height:54px}
+}
+</style>
+</head>
+<body>
+<div class="scroll-bar" id="scrollBar" aria-hidden="true"></div>
+
+<div class="wrap">
+<header>
+  <a class="brand" href="#topo" aria-label="Phelion Digital">
+    <img class="logo" alt="Phelion Digital" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgMTUwIj48ZGVmcz4KPGxpbmVhckdyYWRpZW50IGlkPSJiIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMkY4QkZGIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMTlEM0ZGIi8+PC9saW5lYXJHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJzIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjRkZGRkZGIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjOEZBMEI4Ii8+PC9saW5lYXJHcmFkaWVudD4KPHJhZGlhbEdyYWRpZW50IGlkPSJnIiBjeD0iLjUiIGN5PSIuNCIgcj0iLjU1Ij48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMwRTJBNUEiIHN0b3Atb3BhY2l0eT0iLjc1Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDAwIiBzdG9wLW9wYWNpdHk9IjAiLz48L3JhZGlhbEdyYWRpZW50Pgo8L2RlZnM+PHJlY3Qgd2lkdGg9IjY0MCIgaGVpZ2h0PSIxNTAiIGZpbGw9IiMwMDAiLz4KPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTExNiAtNTYpIHNjYWxlKC40NSkiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAgLTEwKSI+CjxyZWN0IHg9IjQxMiIgeT0iMjAwIiB3aWR0aD0iNjYiIGhlaWdodD0iMjM2IiByeD0iNiIgZmlsbD0idXJsKCNzKSIvPgo8cGF0aCBkPSJNNDc4IDIzMkg1NTJhNjIgNjIgMCAwIDEgMCAxMjRINDc4IiBmaWxsPSJub25lIiBzdHJva2U9InVybCgjYikiIHN0cm9rZS13aWR0aD0iNTAiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPHBhdGggZD0iTTQ3OCAyMzJINTUyYTYyIDYyIDAgMCAxIDAgMTI0SDQ3OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjE2IiBzdHJva2Utd2lkdGg9IjYiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAgLTE0KSIvPgo8ZyBmaWxsPSIjMkY4QkZGIj4KPHJlY3QgeD0iMzY2IiB5PSIyMTQiIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgb3BhY2l0eT0iLjk1Ii8+PHJlY3QgeD0iMzQyIiB5PSIyMzgiIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgb3BhY2l0eT0iLjgiLz4KPHJlY3QgeD0iMzY2IiB5PSIyNjIiIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgb3BhY2l0eT0iLjciLz48cmVjdCB4PSIzMTgiIHk9IjIxNCIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiBvcGFjaXR5PSIuNTUiLz4KPHJlY3QgeD0iMzQyIiB5PSIxOTAiIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgb3BhY2l0eT0iLjg1Ii8+PHJlY3QgeD0iMzE4IiB5PSIyNjIiIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgb3BhY2l0eT0iLjQiLz4KPHJlY3QgeD0iMjk0IiB5PSIyMzgiIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgb3BhY2l0eT0iLjMiLz48cmVjdCB4PSIzOTAiIHk9IjE5MCIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiBvcGFjaXR5PSIxIi8+CjxyZWN0IHg9IjM2NiIgeT0iMTY2IiB3aWR0aD0iMTgiIGhlaWdodD0iMTgiIG9wYWNpdHk9Ii42Ii8+PHJlY3QgeD0iMzQyIiB5PSIyODYiIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgb3BhY2l0eT0iLjM1Ii8+CjwvZz48L2c+PC9nPgo8cGF0aCBkPSJNMjA1LjMxMiA4NC4wVjM5LjE5OTk5OTk5OTk5OTk5NkgyMjQuNzA0UTIzMC43MiAzOS4xOTk5OTk5OTk5OTk5OTYgMjM1LjA3MiA0MS4xNTJRMjM5LjQyNCA0My4xMDQgMjQxLjc5MiA0Ni43NTE5OTk5OTk5OTk5OTVRMjQ0LjE2IDUwLjQgMjQ0LjE2IDU1LjQ1NlEyNDQuMTYgNjAuNDQ4IDI0MS43OTIgNjQuMDk2UTIzOS40MjQgNjcuNzQ0IDIzNS4wNzIgNjkuNjk2UTIzMC43MiA3MS42NDggMjI0LjcwNCA3MS42NDhIMjE1LjY4Vjg0LjBaTTIxNS42OCA2My4ySDIyNC4xMjhRMjI4LjkyOCA2My4yIDIzMS4yOTYgNjEuMTUyUTIzMy42NjQgNTkuMTA0IDIzMy42NjQgNTUuNDU2UTIzMy42NjQgNTEuNzQ0IDIzMS4yOTYgNDkuNjk2UTIyOC45MjggNDcuNjQ3OTk5OTk5OTk5OTk2IDIyNC4xMjggNDcuNjQ3OTk5OTk5OTk5OTk2SDIxNS42OFogTTI4OS44OCA4NC4wVjY1LjYzMkgyNjkuNTI4VjgwLjBIMjU5LjE2VjM5LjE5OTk5OTk5OTk5OTk5NkgyNjkuNTI4VjU2Ljg2NDAwMDAwMDAwMDAwNEgyODkuODhWMzkuMTk5OTk5OTk5OTk5OTk2SDMwMC4yNDhWODQuMFogTTMxNy44NzIgODQuMFYzOS4xOTk5OTk5OTk5OTk5OTZIMzUxLjcyOFY0Ny41MTk5OTk5OTk5OTk5OTZIMzI4LjE3NlY1Ny4yNDgwMDAwMDAwMDAwMDVIMzQ4Ljk3NlY2NS4zMTJIMzI4LjE3NlY3NS42OEgzNTIuNTZWODQuMFogTTM2Ny44MTYwMDAwMDAwMDAwMyA4NC4wVjM5LjE5OTk5OTk5OTk5OTk5NkgzNzguMTg0Vjc1LjU1MTk5OTk5OTk5OTk5SDQwMC42NDhWODQuMFogTTQxMy40NzIwMDAwMDAwMDAwNCA4NC4wVjM5LjE5OTk5OTk5OTk5OTk5Nkg0MjMuODQwMDAwMDAwMDAwMDNWODQuMFogTTQ2My4yMjQwMDAwMDAwMDAwNSA4NC43NjhRNDU3LjkxMjAwMDAwMDAwMDAzIDg0Ljc2OCA0NTMuNDAwMDAwMDAwMDAwMDMgODMuMDM5OTk5OTk5OTk5OTlRNDQ4Ljg4ODAwMDAwMDAwMDAzIDgxLjMxMiA0NDUuNTkyMDAwMDAwMDAwMDQgNzguMTc1OTk5OTk5OTk5OTlRNDQyLjI5NjAwMDAwMDAwMDA1IDc1LjAzOTk5OTk5OTk5OTk5IDQ0MC40NzIwMDAwMDAwMDAwNCA3MC44MTZRNDM4LjY0OCA2Ni41OTIgNDM4LjY0OCA2MS41OTk5OTk5OTk5OTk5OTRRNDM4LjY0OCA1Ni42MDgwMDAwMDAwMDAwMDQgNDQwLjQ3MjAwMDAwMDAwMDA0IDUyLjM4NFE0NDIuMjk2MDAwMDAwMDAwMDUgNDguMTYgNDQ1LjYyNCA0NS4wMjRRNDQ4Ljk1MjAwMDAwMDAwMDA2IDQxLjg4OCA0NTMuNDMyIDQwLjE2UTQ1Ny45MTIwMDAwMDAwMDAwMyAzOC40MzIgNDYzLjE2IDM4LjQzMlE0NjguNDcyMDAwMDAwMDAwMDQgMzguNDMyIDQ3Mi45MjAwMDAwMDAwMDAxIDQwLjE2UTQ3Ny4zNjgwMDAwMDAwMDAwNSA0MS44ODggNDgwLjY2NDAwMDAwMDAwMDA0IDQ1LjAyNFE0ODMuOTYwMDAwMDAwMDAwMDQgNDguMTYgNDg1LjgxNjAwMDAwMDAwMDAzIDUyLjM1MlE0ODcuNjcyIDU2LjU0NCA0ODcuNjcyIDYxLjU5OTk5OTk5OTk5OTk5NFE0ODcuNjcyIDY2LjU5MiA0ODUuODE2MDAwMDAwMDAwMDMgNzAuODQ4UTQ4My45NjAwMDAwMDAwMDAwNCA3NS4xMDQgNDgwLjY2NDAwMDAwMDAwMDA0IDc4LjIwOFE0NzcuMzY4MDAwMDAwMDAwMDUgODEuMzEyIDQ3Mi45MjAwMDAwMDAwMDAxIDgzLjAzOTk5OTk5OTk5OTk5UTQ2OC40NzIwMDAwMDAwMDAwNCA4NC43NjggNDYzLjIyNDAwMDAwMDAwMDA1IDg0Ljc2OFpNNDYzLjE2IDc1LjkzNlE0NjYuMTY4MDAwMDAwMDAwMDYgNzUuOTM2IDQ2OC42OTYgNzQuOTEyUTQ3MS4yMjQwMDAwMDAwMDAwNSA3My44ODggNDczLjE0NCA3MS45NjhRNDc1LjA2NCA3MC4wNDggNDc2LjEyIDY3LjQyNFE0NzcuMTc2MDAwMDAwMDAwMDQgNjQuOCA0NzcuMTc2MDAwMDAwMDAwMDQgNjEuNTk5OTk5OTk5OTk5OTk0UTQ3Ny4xNzYwMDAwMDAwMDAwNCA1OC40IDQ3Ni4xMiA1NS43NzU5OTk5OTk5OTk5OTZRNDc1LjA2NCA1My4xNTIgNDczLjE3NjAwMDAwMDAwMDA0IDUxLjIzMlE0NzEuMjg4MDAwMDAwMDAwMDcgNDkuMzEyIDQ2OC43MjgwMDAwMDAwMDAwNyA0OC4yODhRNDY2LjE2ODAwMDAwMDAwMDA2IDQ3LjI2Mzk5OTk5OTk5OTk5NiA0NjMuMTYgNDcuMjYzOTk5OTk5OTk5OTk2UTQ2MC4xNTIwMDAwMDAwMDAwNCA0Ny4yNjM5OTk5OTk5OTk5OTYgNDU3LjYyNCA0OC4yODhRNDU1LjA5NjAwMDAwMDAwMDA2IDQ5LjMxMiA0NTMuMTc2MDAwMDAwMDAwMDQgNTEuMjMyUTQ1MS4yNTYwMDAwMDAwMDAwMyA1My4xNTIgNDUwLjIwMDAwMDAwMDAwMDA1IDU1Ljc3NTk5OTk5OTk5OTk5NlE0NDkuMTQ0MDAwMDAwMDAwMDYgNTguNCA0NDkuMTQ0MDAwMDAwMDAwMDYgNjEuNTk5OTk5OTk5OTk5OTk0UTQ0OS4xNDQwMDAwMDAwMDAwNiA2NC43MzYgNDUwLjIwMDAwMDAwMDAwMDA1IDY3LjM5MlE0NTEuMjU2MDAwMDAwMDAwMDMgNzAuMDQ4IDQ1My4xNDQgNzEuOTY4UTQ1NS4wMzIwMDAwMDAwMDAwNCA3My44ODggNDU3LjU5MjAwMDAwMDAwMDA0IDc0LjkxMlE0NjAuMTUyMDAwMDAwMDAwMDQgNzUuOTM2IDQ2My4xNiA3NS45MzZaIE01MDIuNDgwMDAwMDAwMDAwMSA4NC4wVjM5LjE5OTk5OTk5OTk5OTk5Nkg1MTEuMDU2MDAwMDAwMDAwMDRMNTMzLjMyODAwMDAwMDAwMDEgNjYuNFYzOS4xOTk5OTk5OTk5OTk5OTZINTQzLjU2ODAwMDAwMDAwMDFWODQuMEg1MzUuMDU2TDUxMi43MiA1Ni44Vjg0LjBaICIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik0yMDUuMzEgMTIwLjBWMTA0LjZIMjExLjhRMjE0LjI2NCAxMDQuNiAyMTYuMTQ1IDEwNS41NjhRMjE4LjAyNiAxMDYuNTM2IDIxOS4wNzEgMTA4LjI3NFEyMjAuMTE1OTk5OTk5OTk5OTkgMTEwLjAxMiAyMjAuMTE1OTk5OTk5OTk5OTkgMTEyLjNRMjIwLjExNTk5OTk5OTk5OTk5IDExNC41ODggMjE5LjA3MSAxMTYuMzI2UTIxOC4wMjYgMTE4LjA2NCAyMTYuMTQ1IDExOS4wMzJRMjE0LjI2NCAxMjAuMCAyMTEuOCAxMjAuMFpNMjA3LjUxIDExOC4wODZIMjExLjY2OFEyMTMuNTgyIDExOC4wODYgMjE0Ljk3ODk5OTk5OTk5OTk4IDExNy4zNlEyMTYuMzc2IDExNi42MzQgMjE3LjE0NjAwMDAwMDAwMDAyIDExNS4zMjVRMjE3LjkxNiAxMTQuMDE2IDIxNy45MTYgMTEyLjNRMjE3LjkxNiAxMTAuNTYyIDIxNy4xNDYwMDAwMDAwMDAwMiAxMDkuMjY0MDAwMDAwMDAwMDFRMjE2LjM3NiAxMDcuOTY2MDAwMDAwMDAwMDEgMjE0Ljk3ODk5OTk5OTk5OTk4IDEwNy4yNDAwMDAwMDAwMDAwMVEyMTMuNTgyIDEwNi41MTQgMjExLjY2OCAxMDYuNTE0SDIwNy41MVogTTIzOC40ODIgMTIwLjBWMTA0LjZIMjQwLjY4MlYxMjAuMFogTTI2Ny4yNTQgMTIwLjE3NlEyNjUuNDcyMDAwMDAwMDAwMDQgMTIwLjE3NiAyNjMuOTc2IDExOS41OTNRMjYyLjQ4IDExOS4wMSAyNjEuMzggMTE3Ljk0MzAwMDAwMDAwMDAxUTI2MC4yODAwMDAwMDAwMDAwMyAxMTYuODc2IDI1OS42NjQgMTE1LjQ0NlEyNTkuMDQ4IDExNC4wMTYgMjU5LjA0OCAxMTIuMzAwMDAwMDAwMDAwMDFRMjU5LjA0OCAxMTAuNTg0IDI1OS42NjQgMTA5LjE1NFEyNjAuMjgwMDAwMDAwMDAwMDMgMTA3LjcyNCAyNjEuMzkxIDEwNi42NTcwMDAwMDAwMDAwMVEyNjIuNTAyIDEwNS41OSAyNjMuOTk4MDAwMDAwMDAwMDUgMTA1LjAwN1EyNjUuNDk0IDEwNC40MjQgMjY3LjI5OCAxMDQuNDI0UTI2OS4xMjQgMTA0LjQyNCAyNzAuNjQyMDAwMDAwMDAwMDUgMTA1LjAxOFEyNzIuMTYgMTA1LjYxMiAyNzMuMjE2IDEwNi44TDI3MS44NTIwMDAwMDAwMDAwMyAxMDguMTY0UTI3MC45MDYgMTA3LjI0IDI2OS43OTUgMTA2LjgxMVEyNjguNjg0IDEwNi4zODIgMjY3LjM4NiAxMDYuMzgyUTI2Ni4wNjYwMDAwMDAwMDAwMyAxMDYuMzgyIDI2NC45MzMgMTA2LjgyMlEyNjMuOCAxMDcuMjYyIDI2Mi45NzUgMTA4LjA1NFEyNjIuMTUwMDAwMDAwMDAwMDMgMTA4Ljg0NiAyNjEuNjk5IDEwOS45MzVRMjYxLjI0OCAxMTEuMDI0IDI2MS4yNDggMTEyLjNRMjYxLjI0OCAxMTMuNTU0IDI2MS42OTkgMTE0LjY0M1EyNjIuMTUwMDAwMDAwMDAwMDMgMTE1LjczMiAyNjIuOTc1IDExNi41MzVRMjYzLjggMTE3LjMzOCAyNjQuOTIyIDExNy43Nzc5OTk5OTk5OTk5OVEyNjYuMDQ0MDAwMDAwMDAwMDQgMTE4LjIxOCAyNjcuMzY0MDAwMDAwMDAwMDMgMTE4LjIxOFEyNjguNTk2IDExOC4yMTggMjY5Ljc0IDExNy44MjJRMjcwLjM3ODAwMDAwMDAwMDA0IDExNy42MDIgMjcwLjk3MjAwMDAwMDAwMDA0IDExNy4yMjhWMTEyLjIxMkgyNzMuMDg0VjExOC4yMThRMjcxLjk0IDExOS4xODYgMjcwLjQxMSAxMTkuNjgxMDAwMDAwMDAwMDFRMjY4Ljg4MiAxMjAuMTc2IDI2Ny4yNTQgMTIwLjE3NlogTTI5Mi4yODYgMTIwLjBWMTA0LjZIMjk0LjQ4NlYxMjAuMFogTTMxNy4xNjQgMTIwLjBWMTA2LjUxNEgzMTEuODg0VjEwNC42SDMyNC42MjJWMTA2LjUxNEgzMTkuMzQyVjEyMC4wWiBNMzM5LjY4OCAxMjAuMCAzNDYuNjYyIDEwNC42SDM0OC44NEwzNTUuODM1OTk5OTk5OTk5OTYgMTIwLjBIMzUzLjUyNTk5OTk5OTk5OTk1TDM1MS44MzIgMTE2LjE1SDM0My42NDc5OTk5OTk5OTk5N0wzNDEuOTUzOTk5OTk5OTk5OTUgMTIwLjBaTTM1MS4wNjE5OTk5OTk5OTk5NSAxMTQuMzkgMzQ3LjczOTk5OTk5OTk5OTk1IDEwNi44NDQgMzQ0LjQxOCAxMTQuMzlaIE0zNzMuMTIzOTk5OTk5OTk5OTcgMTIwLjBWMTA0LjZIMzc1LjMyMzk5OTk5OTk5OTk2VjExOC4wODZIMzgzLjY2MlYxMjAuMFogIiBmaWxsPSJ1cmwoI2IpIi8+PC9zdmc+">
+  </a>
+  <nav class="desktop-nav" aria-label="Principal">
+    <a class="l" href="#servicos">Serviços</a>
+    <a class="l" href="#como">Processo</a>
+    <a class="l" href="#planos">Planos</a>
+    <a class="l" href="#depoimentos">Depoimentos</a>
+    <a class="l" href="#faq">FAQ</a>
+    <a class="btn" href="https://wa.me/5511994302511?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Phelion%20Digital%20e%20quero%20saber%20mais." target="_blank" rel="noopener">Falar com a gente</a>
+  </nav>
+  <button class="menu-btn" type="button" id="menuOpen" aria-expanded="false" aria-controls="mobileDrawer">Menu</button>
+</header>
+
+<div class="mobile-drawer" id="mobileDrawer" role="dialog" aria-modal="true" aria-label="Navegação">
+  <button class="mobile-close" type="button" id="menuClose">Fechar</button>
+  <a href="#servicos">Serviços</a>
+  <a href="#como">Como funciona</a>
+  <a href="#planos">Planos</a>
+  <a href="#depoimentos">Depoimentos</a>
+  <a href="#faq">FAQ</a>
+  <a class="btn" href="https://wa.me/5511994302511?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Phelion%20Digital%20e%20quero%20saber%20mais." target="_blank" rel="noopener">Falar no WhatsApp</a>
+</div>
+
+<main id="topo">
+<div class="hx reveal">
+  <div class="hx-t">
+    <div class="eyebrow">Presença local de alta conversão</div>
+    <h1>Leve a sua loja para o futuro digital.</h1>
+    <p class="lead">Criamos sites rápidos e colocamos a sua loja no Google, para os clientes da região encontrarem você e chamarem direto no WhatsApp.</p>
+    <div class="cta">
+      <a class="btn" href="https://wa.me/5511994302511?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Phelion%20Digital%20e%20quero%20saber%20mais." target="_blank" rel="noopener">Quero o site da minha loja</a>
+      <a class="btn alt" href="#planos">Ver planos e escopo</a>
+    </div>
+    <div class="trust-strip">
+      <span><i></i>Domínio no nome da loja</span>
+      <span><i></i>Mobile-first e SEO local</span>
+      <span><i></i>Atendimento direto</span>
+    </div>
+  </div>
+  <svg viewBox="0 0 480 440" role="img" aria-label="Camadas flutuantes mostrando o site, o Google e o mapa de uma loja, ligados em rede">
+    <defs>
+      <linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2F8BFF"/><stop offset="1" stop-color="#19D3FF"/></linearGradient>
+      <radialGradient id="pf"><stop offset="0" stop-color="#2F8BFF" stop-opacity=".55"/><stop offset="1" stop-color="#2F8BFF" stop-opacity="0"/></radialGradient>
+      <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    </defs>
+    <ellipse cx="240" cy="398" rx="200" ry="44" fill="url(#pf)"/>
+    <ellipse class="pulse" cx="240" cy="398" rx="190" ry="42" fill="none" stroke="#2F8BFF" stroke-width="1.5"/>
+    <ellipse class="pulse" cx="240" cy="398" rx="130" ry="28" fill="none" stroke="#19D3FF" stroke-width="1.5"/>
+    <g class="float">
+      <path d="M240 158V318" stroke="#19D3FF" stroke-opacity=".7" stroke-width="2" stroke-dasharray="4 7"/>
+      <g transform="translate(240 318) matrix(.866 .5 -.866 .5 0 0)"><rect x="-75" y="-75" width="150" height="150" rx="10" fill="rgba(47,139,255,.14)" stroke="url(#gl)" stroke-width="2.2"/><path d="M-45 -75v150M0 -75v150M45 -75v150M-75 -45h150M-75 0h150M-75 45h150" stroke="#2F8BFF" stroke-opacity=".35" stroke-width="1.5"/><circle cx="18" cy="-12" r="11" fill="url(#gl)"/><circle cx="18" cy="-12" r="4" fill="#02040A"/></g>
+      <g transform="translate(240 238) matrix(.866 .5 -.866 .5 0 0)"><rect x="-75" y="-75" width="150" height="150" rx="10" fill="rgba(47,139,255,.14)" stroke="url(#gl)" stroke-width="2.2"/><rect x="-52" y="-34" width="104" height="12" rx="6" fill="url(#gl)"/><rect x="-52" y="-8" width="76" height="12" rx="6" fill="#fff" fill-opacity=".28"/><rect x="-52" y="18" width="92" height="12" rx="6" fill="#fff" fill-opacity=".18"/></g>
+      <g transform="translate(240 158) matrix(.866 .5 -.866 .5 0 0)"><rect x="-75" y="-75" width="150" height="150" rx="10" fill="rgba(47,139,255,.14)" stroke="url(#gl)" stroke-width="2.2" filter="url(#glow)"/><rect x="-55" y="-56" width="110" height="46" rx="8" fill="url(#gl)"/><rect x="-55" y="-2" width="50" height="34" rx="6" fill="#fff" fill-opacity=".2"/><rect x="5" y="-2" width="50" height="34" rx="6" fill="#fff" fill-opacity=".2"/><rect x="-55" y="42" width="70" height="10" rx="5" fill="#fff" fill-opacity=".35"/></g>
+      <circle cx="240" cy="158" r="5" fill="#19D3FF" filter="url(#glow)"/>
+      <circle cx="240" cy="238" r="5" fill="#19D3FF" filter="url(#glow)"/>
+      <circle cx="240" cy="318" r="5" fill="#19D3FF" filter="url(#glow)"/>
+      <g transform="translate(6 86)"><rect width="156" height="54" rx="14" fill="#05070D" fill-opacity=".92" stroke="#2F8BFF" stroke-width="1.6"/><text x="16" y="23" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#fff">Sua loja no Google</text><text x="16" y="43" font-family="Arial,sans-serif" font-size="14" fill="#19D3FF">★★★★★</text></g>
+      <g transform="translate(322 70)"><rect width="150" height="54" rx="14" fill="#05070D" fill-opacity=".92" stroke="#2F8BFF" stroke-width="1.6"/><circle cx="20" cy="27" r="5" fill="#2BD96B" filter="url(#glow)"/><text x="34" y="24" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#fff">Site no ar</text><text x="34" y="42" font-family="Arial,sans-serif" font-size="11" fill="#A9B3D1">aberto 24 horas</text></g>
+      <g transform="translate(316 290)"><rect width="158" height="54" rx="14" fill="#05070D" fill-opacity=".92" stroke="#2BD96B" stroke-width="1.6"/><circle cx="22" cy="27" r="9" fill="#2BD96B"/><text x="40" y="24" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#fff">Novo cliente</text><text x="40" y="42" font-family="Arial,sans-serif" font-size="11" fill="#A9B3D1">chamando no WhatsApp</text></g>
+      <path d="M162 113L214 140M322 97L270 132M316 317L270 300" stroke="#2F8BFF" stroke-opacity=".6" stroke-width="1.5" stroke-dasharray="3 5"/>
+    </g>
+    <rect x="70" y="60" width="14" height="14" fill="#2F8BFF" opacity="0.9"/><rect x="90" y="44" width="14" height="14" fill="#2F8BFF" opacity="0.5"/><rect x="90" y="76" width="14" height="14" fill="#2F8BFF" opacity="0.6"/><rect x="110" y="60" width="14" height="14" fill="#2F8BFF" opacity="0.3"/><rect x="50" y="76" width="14" height="14" fill="#2F8BFF" opacity="0.35"/><rect x="396" y="360" width="14" height="14" fill="#2F8BFF" opacity="0.8"/><rect x="416" y="344" width="14" height="14" fill="#2F8BFF" opacity="0.45"/><rect x="416" y="376" width="14" height="14" fill="#2F8BFF" opacity="0.5"/><rect x="436" y="360" width="14" height="14" fill="#2F8BFF" opacity="0.25"/>
+  </svg>
+</div>
+
+<div class="trust-grid reveal" aria-label="Pilares de confiança">
+  <div class="trust-card"><strong>Sem refém técnico</strong><span>Domínio e acessos ficam no nome da sua empresa.</span></div>
+  <div class="trust-card"><strong>SEO Local estruturado</strong><span>Dados estruturados, rotas e foco no bairro.</span></div>
+  <div class="trust-card"><strong>Velocidade mobile</strong><span>Leitura limpa e CTAs diretos sem distrações.</span></div>
+  <div class="trust-card"><strong>Acompanhamento real</strong><span>Ajustes pós-publicação com quem montou.</span></div>
+</div>
+</main>
+</div>
+
+<section class="bn reveal"><div class="wrap">
+<div class="banner">
+  <svg class="px" viewBox="0 0 220 160" aria-hidden="true"><g fill="#2F8BFF"><rect x="10" y="10" width="14" height="14" opacity=".9"/><rect x="34" y="10" width="14" height="14" opacity=".6"/><rect x="58" y="10" width="14" height="14" opacity=".3"/><rect x="10" y="34" width="14" height="14" opacity=".6"/><rect x="34" y="34" width="14" height="14" opacity=".35"/><rect x="10" y="58" width="14" height="14" opacity=".3"/><rect x="82" y="10" width="14" height="14" opacity=".15"/><rect x="58" y="34" width="14" height="14" opacity=".15"/></g></svg>
+  <div class="bt">
+    <h2>Seu site pronto para atrair clientes todos os dias.</h2>
+    <p>Página profissional, rápida no celular e com botão de WhatsApp. Você só aprova, a gente cuida do resto.</p>
+    <ul class="chips"><li>Rápido no celular</li><li>Aparece no Google</li><li>WhatsApp com um clique</li></ul>
+    <a class="btn" href="https://wa.me/5511994302511?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Phelion%20Digital%20e%20quero%20saber%20mais." target="_blank" rel="noopener">Quero o meu site</a>
+  </div>
+  <svg class="art" viewBox="0 0 320 340" role="img" aria-label="Celular mostrando o site de uma loja e uma conversa no WhatsApp">
+    <circle cx="170" cy="170" r="130" fill="#2F8BFF" opacity=".16"/>
+    <rect x="105" y="8" width="130" height="324" rx="26" fill="#05070D" stroke="#2F8BFF" stroke-width="3"/>
+    <rect x="116" y="30" width="108" height="288" rx="12" fill="#0D1530"/>
+    <rect x="116" y="30" width="108" height="84" rx="12" fill="#2F8BFF"/>
+    <rect x="128" y="48" width="64" height="9" rx="4" fill="#fff"/><rect x="128" y="64" width="44" height="7" rx="3" fill="#fff" opacity=".7"/>
+    <rect x="116" y="126" width="50" height="44" rx="8" fill="#1A2750"/><rect x="174" y="126" width="50" height="44" rx="8" fill="#1A2750"/>
+    <rect x="116" y="182" width="108" height="8" rx="4" fill="#1A2750"/><rect x="116" y="198" width="76" height="8" rx="4" fill="#1A2750"/>
+    <g transform="translate(8 120)"><rect width="130" height="50" rx="16" fill="#fff"/><text x="14" y="22" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#05070D">Olá! Quero saber</text><text x="14" y="38" font-family="Arial,sans-serif" font-size="12" fill="#05070D">mais sobre a loja</text></g>
+    <g transform="translate(205 52)"><rect width="108" height="54" rx="14" fill="#05070D" stroke="#2F8BFF" stroke-width="2"/><text x="12" y="22" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#fff">Google</text><text x="12" y="43" font-family="Arial,sans-serif" font-size="15" fill="#2F8BFF">★★★★★</text></g>
+    <g fill="#2F8BFF"><rect x="260" y="220" width="14" height="14"/><rect x="280" y="240" width="14" height="14" opacity=".6"/><rect x="260" y="260" width="14" height="14" opacity=".35"/><rect x="240" y="240" width="14" height="14" opacity=".8"/></g>
+  </svg>
+</div>
+</div></section>
+
+<section id="servicos" class="reveal">
+<div class="wrap">
+  <div class="sec-head">
+    <div class="eyebrow">Serviços</div>
+    <h2>O que a sua loja ganha com a Phelion</h2>
+    <p>Cada serviço resolve um motivo pelo qual o cliente passa batido pela sua loja hoje.</p>
+  </div>
+  <div class="grid3">
+    <article class="card">
+      <div class="ill"><svg viewBox="0 0 300 170" aria-hidden="true"><rect x="95" y="14" width="110" height="156" rx="18" fill="#05070D" stroke="#2F8BFF" stroke-width="2"/><rect x="103" y="30" width="94" height="140" rx="6" fill="#0D1530"/><rect x="109" y="38" width="82" height="34" rx="6" fill="#2F8BFF"/><rect x="109" y="80" width="38" height="28" rx="5" fill="#1A2750"/><rect x="153" y="80" width="38" height="28" rx="5" fill="#1A2750"/><rect x="109" y="116" width="82" height="8" rx="4" fill="#253A6E"/><rect x="109" y="132" width="56" height="8" rx="4" fill="#253A6E"/><rect x="109" y="148" width="82" height="16" rx="8" fill="#19D3FF"/></svg></div>
+      <div class="tx"><h3>Site da sua loja</h3><p>Página profissional, rápida no celular, com seus produtos, horários, endereço e botão de WhatsApp.</p></div>
+    </article>
+    <article class="card">
+      <div class="ill"><svg viewBox="0 0 300 170" aria-hidden="true"><rect x="30" y="20" width="240" height="40" rx="20" fill="#0D1530" stroke="#2F8BFF" stroke-width="2.5"/><circle cx="56" cy="40" r="8" fill="none" stroke="#19D3FF" stroke-width="2.5"/><path d="M62 46l7 7" stroke="#19D3FF" stroke-width="2.5" stroke-linecap="round"/><rect x="82" y="35" width="120" height="10" rx="5" fill="#1A2750"/><rect x="30" y="76" width="240" height="94" rx="14" fill="#0D1530" stroke="#16284F" stroke-width="2"/><path d="M52 150l30-24 28 14 34-30 40 20 34-18" fill="none" stroke="#2F8BFF" stroke-opacity=".55" stroke-width="3"/><g transform="translate(120 84)"><path d="M18 0a18 18 0 0 0-18 18c0 13 18 32 18 32s18-19 18-32A18 18 0 0 0 18 0z" fill="#2F8BFF" stroke="#19D3FF" stroke-width="2"/><circle cx="18" cy="18" r="6" fill="#02040A"/></g></svg></div>
+      <div class="tx"><h3>Aparecer no Google</h3><p>Ajustamos o seu perfil e o seu site para a loja ser encontrada por quem procura perto de você.</p></div>
+    </article>
+    <article class="card">
+      <div class="ill"><svg viewBox="0 0 300 170" aria-hidden="true"><rect x="40" y="24" width="120" height="146" rx="14" fill="#0D1530" stroke="#2F8BFF" stroke-width="2.5"/><rect x="52" y="36" width="96" height="62" rx="8" fill="#2F8BFF"/><circle cx="100" cy="67" r="16" fill="#02040A"/><rect x="52" y="108" width="70" height="8" rx="4" fill="#253A6E"/><rect x="52" y="124" width="48" height="8" rx="4" fill="#253A6E"/><g transform="translate(150 78)"><rect width="124" height="52" rx="16" fill="#05070D" stroke="#19D3FF" stroke-width="2"/><path d="M20 52l-4 16 18-12z" fill="#05070D"/><rect x="14" y="14" width="78" height="8" rx="4" fill="#fff"/><rect x="14" y="30" width="50" height="8" rx="4" fill="#2F8BFF"/></g></svg></div>
+      <div class="tx"><h3>Instagram que vende</h3><p>Perfil organizado e postagens simples para mostrar a loja e levar o cliente direto para o seu WhatsApp.</p></div>
+    </article>
+  </div>
+</div>
+</section>
+
+<section class="band reveal" id="como">
+<div class="wrap">
+  <div class="sec-head">
+    <div class="eyebrow">Passo a passo</div>
+    <h2>Do primeiro contato ao site no ar</h2>
+    <p>Você não precisa entender de tecnologia. A gente cuida da parte técnica e você só aprova.</p>
+  </div>
+  <ol class="steps">
+    <li><h3>Conversa rápida</h3><p>Você conta o que a loja vende e quem são seus clientes.</p></li>
+    <li><h3>Proposta de visual</h3><p>Mostramos como o site vai ficar, com as cores e fotos da sua loja.</p></li>
+    <li><h3>Site no ar</h3><p>Publicamos, conectamos ao WhatsApp e ao mapa do Google.</p></li>
+    <li><h3>Ajustes</h3><p>Acompanhamos os primeiros resultados e corrigimos o que for preciso para converter mais.</p></li>
+  </ol>
+</div>
+</section>
+
+<section id="planos" class="reveal">
+<div class="wrap">
+  <div class="sec-head">
+    <div class="eyebrow">Escopo claro</div>
+    <h2>Formatos pensados para a rotina da loja</h2>
+    <p>Escolha começar pelo essencial ou ativar o ecossistema completo de captação local.</p>
+  </div>
+  <div class="grid3">
+    <article class="plan-card">
+      <div>
+        <h3>Presença Essencial</h3>
+        <p style="color:var(--muted);margin-top:8px">Para colocar a loja no ar rápido e parar de perder cliques.</p>
+        <ul>
+          <li>Site responsivo de alta conversão</li>
+          <li>Botões de WhatsApp com mensagem</li>
+          <li>Mapa, horários e SEO básico</li>
+        </ul>
+      </div>
+      <a class="btn alt" href="https://wa.me/5511994302511?text=Ol%C3%A1!%20Quero%20or%C3%A7amento%20do%20plano%20Presen%C3%A7a%20Essencial." target="_blank" rel="noopener">Solicitar proposta</a>
+    </article>
+    <article class="plan-card featured">
+      <div>
+        <div class="eyebrow" style="margin-bottom:8px">Mais escolhido</div>
+        <h3>Loja no Mapa</h3>
+        <p style="color:var(--muted);margin-top:8px">Site + Google local para dominar buscas do bairro.</p>
+        <ul>
+          <li>Tudo do Presença Essencial</li>
+          <li>Otimização do perfil no Google</li>
+          <li>Schema LocalBusiness e FAQ</li>
+        </ul>
+      </div>
+      <a class="btn" href="https://wa.me/5511994302511?text=Ol%C3%A1!%20Quero%20or%C3%A7amento%20do%20plano%20Loja%20no%20Mapa." target="_blank" rel="noopener">Quero este plano</a>
+    </article>
+    <article class="plan-card">
+      <div>
+        <h3>Ecossistema Contínuo</h3>
+        <p style="color:var(--muted);margin-top:8px">Atualizações constantes, campanhas e suporte ativo.</p>
+        <ul>
+          <li>Tudo do Loja no Mapa</li>
+          <li>Ajustes mensais de catálogo e ofertas</li>
+          <li>Alinhamento de vitrine no Instagram</li>
+        </ul>
+      </div>
+      <a class="btn alt" href="https://wa.me/5511994302511?text=Ol%C3%A1!%20Quero%20conversar%20sobre%20o%20Ecossistema%20Cont%C3%ADnuo." target="_blank" rel="noopener">Falar sobre suporte</a>
+    </article>
+  </div>
+</div>
+</section>
+
+<section class="band reveal" id="depoimentos">
+<div class="wrap">
+  <div class="sec-head">
+    <div class="eyebrow">Prova social</div>
+    <h2>Quem já colocou a loja no mapa</h2>
+    <p>Exemplos de aplicação para lojas físicas — substitua pelos seus clientes reais antes de publicar.</p>
+  </div>
+  <div class="depo-grid">
+    <article class="depo">
+      <div>
+        <div class="depo-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+        <blockquote>“Antes muita gente nem sabia que tínhamos retirada no balcão. Depois do site e do ajuste no Google, os orçamentos no WhatsApp cresceram de forma consistente.”</blockquote>
+      </div>
+      <div class="depo-meta">
+        <div><strong>Rafael Mendes</strong><span>Auto Peças Centro</span></div>
+        <span class="depo-tag">SEO Local</span>
+      </div>
+    </article>
+    <article class="depo">
+      <div>
+        <div class="depo-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+        <blockquote>“O visual ficou exatamente com a cara da nossa marca, carrega rápido no celular e o cliente já abre a conversa com o produto em mente.”</blockquote>
+      </div>
+      <div class="depo-meta">
+        <div><strong>Camila Rocha</strong><span>Studio &amp; Ótica Vista</span></div>
+        <span class="depo-tag">Site + WhatsApp</span>
+      </div>
+    </article>
+    <article class="depo">
+      <div>
+        <div class="depo-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+        <blockquote>“Eu não tinha tempo para mexer em painel complicado. A Phelion organizou o perfil, o link na bio e deixou tudo pronto para vender.”</blockquote>
+      </div>
+      <div class="depo-meta">
+        <div><strong>Diego Tavares</strong><span>Empório do Bairro</span></div>
+        <span class="depo-tag">Instagram + Mapa</span>
+      </div>
+    </article>
+  </div>
+</div>
+</section>
+
+<section class="reveal" id="faq">
+<div class="wrap">
+  <div class="sec-head">
+    <div class="eyebrow">FAQ</div>
+    <h2>Perguntas frequentes</h2>
+    <p>Respostas diretas sobre prazos, Google, domínio e manutenção para lojas locais.</p>
+  </div>
+  <div class="faq-list">
+    <details class="faq-item" open>
+      <summary>Quanto tempo leva para o site da minha loja ir ao ar?</summary>
+      <div class="faq-body">Em projetos enxutos de página única ou vitrine local, a primeira proposta visual costuma sair em poucos dias úteis após a conversa inicial e o envio das fotos e informações da loja.</div>
+    </details>
+    <details class="faq-item">
+      <summary>Preciso já ter domínio próprio ou perfil no Google Meu Negócio?</summary>
+      <div class="faq-body">Não. Se você já tiver, conectamos tudo; se ainda não tiver, orientamos o registro do domínio e estruturamos o perfil da loja no Google para aparecer nas buscas da região.</div>
+    </details>
+    <details class="faq-item">
+      <summary>O site funciona bem no celular e com WhatsApp?</summary>
+      <div class="faq-body">Sim. O layout é pensado primeiro para celular, com carregamento rápido e botões de WhatsApp com mensagem pronta para reduzir o atrito no atendimento.</div>
+    </details>
+    <details class="faq-item">
+      <summary>Posso pedir alterações de preços, horários ou fotos depois?</summary>
+      <div class="faq-body">Sim. Após a publicação, acompanhamos os primeiros ajustes e podemos combinar atualizações pontuais ou suporte contínuo conforme a rotina da sua loja.</div>
+    </details>
+  </div>
+</div>
+</section>
+
+<div class="wrap reveal">
+<section class="contact">
+  <div class="box">
+    <h2>Pronto para colocar a sua loja no mapa?</h2>
+    <p>Fale direto com a Phelion Digital no WhatsApp, tire suas dúvidas e receba uma proposta sob medida.</p>
+    <div class="contact-actions">
+      <a class="btn" href="https://wa.me/5511994302511?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Phelion%20Digital%20e%20quero%20saber%20mais." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      <button class="btn alt" type="button" id="copyWaBtn" data-wa="+55 (11) 99430-2511">Copiar número</button>
+    </div>
+    <div class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></div>
+  </div>
+</section>
+
+<footer>
+  <span>© <span id="ano">2026</span> Phelion Digital. Todos os direitos reservados.</span>
+  <nav aria-label="Links do rodapé">
+    <a href="#servicos">Serviços</a>
+    <a href="#como">Processo</a>
+    <a href="#planos">Planos</a>
+    <a href="#depoimentos">Depoimentos</a>
+    <a href="#faq">FAQ</a>
+    <a href="https://www.instagram.com/pheliondigital/" target="_blank" rel="noopener">Instagram</a>
+  </nav>
+</footer>
+</div>
+
+<a class="wa-float"
+   href="https://wa.me/5511994302511?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Phelion%20Digital%20e%20quero%20saber%20mais."
+   target="_blank"
+   rel="noopener"
+   aria-label="Falar com a Phelion Digital no WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.78a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45c6.56 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.48-8.41"/>
+  </svg>
+</a>
+
+<script>
+const anoEl = document.getElementById('ano');
+if (anoEl) anoEl.textContent = String(new Date().getFullYear());
+
+const scrollBar = document.getElementById('scrollBar');
+const updateProgress = () => {
+  const h = document.documentElement.scrollHeight - window.innerHeight;
+  const pct = h > 0 ? Math.min(100, Math.max(0, (window.scrollY / h) * 100)) : 0;
+  if (scrollBar) scrollBar.style.width = pct.toFixed(1) + '%';
+};
+window.addEventListener('scroll', updateProgress, { passive: true });
+updateProgress();
+
+const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const reveals = document.querySelectorAll('.reveal');
+if (prefersReduced || !('IntersectionObserver' in window)) {
+  reveals.forEach(el => el.classList.add('in'));
+} else {
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  reveals.forEach(el => io.observe(el));
+}
+
+const copyBtn = document.getElementById('copyWaBtn');
+const feedback = document.getElementById('copyFeedback');
+if (copyBtn && feedback) {
+  copyBtn.addEventListener('click', async () => {
+    const num = copyBtn.dataset.wa || '+55 (11) 99430-2511';
+    try {
+      await navigator.clipboard.writeText(num);
+      feedback.textContent = 'Número copiado: ' + num;
+    } catch {
+      feedback.textContent = 'WhatsApp: ' + num;
+    }
+  });
+}
+
+const drawer = document.getElementById('mobileDrawer');
+const openBtn = document.getElementById('menuOpen');
+const closeBtn = document.getElementById('menuClose');
+if (drawer && openBtn && closeBtn) {
+  const closeDrawer = () => { drawer.classList.remove('open'); openBtn.setAttribute('aria-expanded', 'false'); };
+  openBtn.addEventListener('click', () => { drawer.classList.add('open'); openBtn.setAttribute('aria-expanded', 'true'); });
+  closeBtn.addEventListener('click', closeDrawer);
+  drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', closeDrawer));
+}
+</script>
+</body>
+</html>
